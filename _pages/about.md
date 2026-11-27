@@ -43,7 +43,7 @@ news: false
       <div>
         <h3>Discovery and Spatial Characterisation of Multiple Shortcut Groups for Auditing Vision Model Bias</h3>
         <p><strong>Akshit Achara</strong>, V. Manickam, T. Day, E. Puyol Anton, A. Hammers, and A. P. King.</p>
-        <p class="publication-venue">arXiv, 2026. <span class="publication-links"><a href="https://arxiv.org/pdf/2608.14051">PDF</a></span></p>
+        <p class="publication-venue">TMLR, 2026. <span class="publication-links"><a href="https://openreview.net/pdf?id=Kvr5IFcz8t">PDF</a></span></p>
       </div>
     </article>
 
