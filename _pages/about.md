@@ -15,7 +15,7 @@ news: false
     <h2 id="about-heading">About</h2>
   </div>
   <div class="academic-section-body academic-prose">
-    <p>I am a PhD student at King’s College London, supervised by <a href="https://www.kclmmag.org/team/andrew-king">Prof Andrew King</a>, <a href="https://www.kcl.ac.uk/people/alexander-hammers">Prof Alexander Hammers</a>, and <a href="https://scholar.google.co.uk/citations?user=KbyHPpUAAAAJ&amp;hl=en">Dr Esther Puyol Antón</a>. I am part of the <a href="https://www.drive-health.org.uk/">DRIVE-Health</a> Centre for Doctoral Training and the <a href="https://www.kclmmag.org/home">Motion Modelling &amp; Analysis Group</a>.</p>
+    <p>I am a PhD student at King’s College London, supervised by <a href="https://www.kclmmag.org/team/andrew-king">Prof Andrew King</a>, <a href="https://www.kcl.ac.uk/people/alexander-hammers">Prof Alexander Hammers</a>, and <a href="https://scholar.google.co.uk/citations?user=KbyHPpUAAAAJ&amp;hl=en">Dr Esther Puyol Antón</a>. I am part of the <a href="https://www.drive-health.org.uk/">DRIVE-Health</a> Centre for Doctoral Training and the <a href="https://tesfa.sites.er.kcl.ac.uk/index.html">TESFA Lab</a>.</p>
 
     <p class="research-thesis">My research is guided by a central question: <em>does the model rely on evidence that is meaningful, robust, and generalisable?</em></p>
 
